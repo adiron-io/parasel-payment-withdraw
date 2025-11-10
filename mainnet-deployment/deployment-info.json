@@ -1,0 +1,21 @@
+{
+  "contractAddress": "0x4B0F6BBA63C9f6A1deAcbCAd855931372ccF96E0",
+  "constructorParams": {
+    "bscusdToken": "0x55d398326f99059ff775485246999027b3197955",
+    "AdironToken": "0xBD7EDEF84F90494849251075950aE5a31B2102DB",
+    "initialSigner": "0x07f5188d9126f3e4c86fe29830605f685d22020c",
+    "addresses": {
+      "payoutAddress": "0xd861047a10152e8a06d241fc5598d0a3a9f61254",
+      "marketingSalesAddress": "0x0cb2a68830cdaffc66b43ae1aef095897c170cd8",
+      "researchDevelopmentAddress": "0x0af255004980a62d9f962f4794a93b532c38f27e",
+      "operationsAddress": "0xfe8cb7037086a003bdbc0673af997c9c9791702d",
+      "partnerRewardAddress": "0x56fda6f1c8c5a48f9bb3b4264d1bdbf73b3e705e"
+    }
+  },
+  "network": "BSC Mainnet",
+  "chainId": 56,
+  "deploymentTime": "2025-11-10T06:22:30Z",
+  "deployer": "",
+  "deployerAddress": "",
+  "transactionHash": "0xc9f4d392863f65d881a28275666936967a6b32cd598cf005db7375646ee12137"
+}

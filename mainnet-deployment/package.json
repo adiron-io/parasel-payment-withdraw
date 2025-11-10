@@ -1,0 +1,45 @@
+{
+  "name": "parasel-payment-withdraw-mainnet-deployment",
+  "version": "1.0.0",
+  "description": "BSC Mainnet deployment scripts for ParaselPaymentWithdraw contract using Thirdweb CLI",
+  "main": "deploy.js",
+  "scripts": {
+    "deploy": "node deploy.js",
+    "verify": "node verify.js",
+    "setup": "cp mainnet.env.example mainnet.env && echo 'Please edit mainnet.env with your actual values'",
+    "check-balance": "node check-balance.js",
+    "validate-config": "node validate-config.js",
+    "pre-deploy": "npm run validate-config && npm run check-balance",
+    "full-deploy": "npm run pre-deploy && npm run deploy && npm run verify"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0",
+    "thirdweb": "^5.111.2",
+    "ethers": "^5.7.2",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-verify": "^2.1.2",
+    "hardhat": "^2.26.3",
+    "chalk": "^4.1.2",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  },
+  "keywords": [
+    "blockchain",
+    "bsc",
+    "mainnet",
+    "thirdweb",
+    "deployment",
+    "smart-contract"
+  ],
+  "author": "Adiron Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adiron/parasel-payment-withdraw"
+  }
+}
